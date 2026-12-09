@@ -14,7 +14,7 @@ const yt = id => still(id) || `https://img.youtube.com/vi/${id}/maxresdefault.jp
    Roles exactly as credited on IMDb. One row per title,
    series shown with year range. Sorted by most recent year. */
 const credits = [
-  // — 2027 / 2026 · added 9 Dec 2026; titles on IMDb, Pavel's credit not filed yet. Kennedy: poster cropped from Netflix's first-look still.
+  // — 2027 / 2026 · added 9 Dec 2026; titles on IMDb, Pavel's credit not filed yet. Kennedy: Netflix first-look still; Vyvolený: Artcam key art.
   { t: 'Kennedy', y: 2027, studio: 'Netflix', role: 'supervising location manager', type: 'tv', img: A+'kennedy.jpg', yt: 'c7ajLOTAgyc', tt: 'tt30292738', pending: true },
   { t: 'Lajna – konečně film!', o: 'in cinemas from 7 Jan 2027 (Bioscop)', y: 2027, studio: 'Logline Production · Bioscop', role: 'location manager', type: 'feature', img: A+'lajna-konecne-film.jpg', yt: 'xSlefMRlDPs', tt: 'tt45968458', pending: true },
   { t: 'Vyvolený', o: 'Gregorius, the Chosen One · in cinemas 3 Dec 2026', y: 2026, studio: 'Background Films · Artcam', role: 'supervising location manager', type: 'feature', img: A+'vyvoleny.jpg', yt: 'CaphDbpOJXs', tt: 'tt12389922', pending: true },
