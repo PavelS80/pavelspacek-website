@@ -1,5 +1,6 @@
 /* Site data (16 Oct 2026, from the V6 Archive Showreel variant).
-   credits: 55 titles (52 on IMDb + Kluci + Drive + Spálená hora, pending: true = Pavel's IMDb credit not filed yet).
+   credits: 59 titles (52 on IMDb + Kluci, Drive, Spálená hora, Kennedy, Lajna – konečně film!, Vyvolený, Rekordwoman;
+   pending: true = Pavel's IMDb credit not filed yet).
    featured: the 20 hand-picked titles + Kluci (isNew). Fields: t title, o alt title, y/ey years,
    studio, role (exact IMDb credit), type feature|tv|short, img poster, yt YouTube trailer id, tt IMDb id. */
 const A = 'assets/';
@@ -13,6 +14,16 @@ const yt = id => still(id) || `https://img.youtube.com/vi/${id}/maxresdefault.jp
    Roles exactly as credited on IMDb. One row per title,
    series shown with year range. Sorted by most recent year. */
 const credits = [
+  // — 2027 / 2026 · added 9 Dec 2026 (Pavel: "vše přidat"); titles on IMDb, Pavel's credit not filed yet.
+  // Kennedy = the Netflix series shot in the Czech Republic in spring 2026 under a code name; only the public title goes here
+  // (Stillking vendor agreement VII.5: no non-public locations, crew, call sheets or photos). Poster = crop of Netflix's first-look still.
+  { t: 'Kennedy', y: 2027, studio: 'Netflix', role: 'supervising location manager', type: 'tv', img: A+'kennedy.jpg', yt: 'c7ajLOTAgyc', tt: 'tt30292738', pending: true },
+  // Lajna: location department as sent to Logline for the end credits (15 and 21 Sep 2026); release date from Bioscop's poster.
+  { t: 'Lajna – konečně film!', o: 'in cinemas from 7 Jan 2027 (Bioscop)', y: 2027, studio: 'Logline Production · Bioscop', role: 'location manager', type: 'feature', img: A+'lajna-konecne-film.jpg', yt: 'xSlefMRlDPs', tt: 'tt45968458', pending: true },
+  // Vyvolený: Background Films (CZ/PL/RO), Artcam release 3 Dec 2026 (Czech Film Center, Artcam). Poster = crop of an Artcam publicity still.
+  { t: 'Vyvolený', o: 'Gregorius, the Chosen One · in cinemas 3 Dec 2026', y: 2026, studio: 'Background Films · Artcam', role: 'supervising location manager', type: 'feature', img: A+'vyvoleny.jpg', yt: 'CaphDbpOJXs', tt: 'tt12389922', pending: true },
+  // Rekordwoman: Oneplay original (Bionaut Works, Mini Max Films), dir. Dan Wlodarczyk; no official trailer yet.
+  { t: 'Rekordwoman', o: 'Record(wo)man · Oneplay original', y: 2026, studio: 'Oneplay · Bionaut', role: 'supervising location manager', type: 'tv', img: A+'rekordwoman.jpg', tt: 'tt38876129', pending: true },
   // — 2026 · pending: title is on IMDb, Pavel's credit not filed yet
   { t: 'Kluci to vidí jinak než holky', o: "Don't You Know It's Different for Girls (working title)", y: 2026, studio: 'Lucky Man Films', role: 'supervising location manager', type: 'feature', img: A+'kluci-holky.jpg', yt: 'ubqQPxmJcJQ', tt: 'tt43663737', pending: true },
   { t: 'Drive – The Pretenders', o: 'Prime Video original · worldwide from 28 Oct 2026', y: 2026, studio: 'Bavaria Fiction · Amazon MGM Studios', role: 'supervising location manager', type: 'feature', img: A+'drive-the-pretenders.jpg', yt: '-sV69CJwUwU', tt: 'tt37180686', pending: true },
@@ -109,6 +120,10 @@ const featured = [
   { t: 'The Rookie', y: '2018', studio: 'ABC', dir: 'series', yt: '8BPlx6eK1vc', img: A+'the-rookie.jpg', fb: yt('8BPlx6eK1vc') },
   { t: 'Kluci to vidí jinak než holky', y: '2026', studio: 'Lucky Man Films', dir: 'David Ondříček', yt: 'ubqQPxmJcJQ', img: A+'kluci-holky.jpg', fb: yt('ubqQPxmJcJQ'), isNew: true },
   { t: 'Drive – The Pretenders', y: '2026', studio: 'Prime Video · Bavaria Fiction', dir: 'Sergej Moya', yt: '-sV69CJwUwU', img: A+'drive-the-pretenders.jpg', fb: yt('-sV69CJwUwU'), isNew: true },
+  { t: 'Lajna – konečně film!', y: '2027', studio: 'Logline Production · Bioscop', dir: 'Vladimír Skórka', yt: 'xSlefMRlDPs', img: A+'lajna-konecne-film.jpg', fb: yt('xSlefMRlDPs'), isNew: true },
+  { t: 'Vyvolený', y: '2026', studio: 'Background Films · Artcam', dir: 'Tomasz Mielnik', yt: 'CaphDbpOJXs', img: A+'vyvoleny.jpg', fb: yt('CaphDbpOJXs'), isNew: true },
+  { t: 'Kennedy', y: '2027', studio: 'Netflix', dir: 'series', yt: 'c7ajLOTAgyc', img: A+'kennedy.jpg', fb: yt('c7ajLOTAgyc'), isNew: true },
+  { t: 'Rekordwoman', y: '2026', studio: 'Oneplay · Bionaut', dir: 'Dan Wlodarczyk', img: A+'rekordwoman.jpg', isNew: true },
   { t: 'Live a Little', y: '2025', studio: 'Film i Väst · Amarcord', dir: 'Fanny Ovesen', yt: '8y1DHBLoMQw', img: A+'live-a-little.jpg', fb: yt('8y1DHBLoMQw'), isNew: true },
   { t: 'Franz', y: '2025', studio: 'X-Filme · Bioscop', dir: 'Agnieszka Holland', yt: 'f78r0tpG5fg', img: A+'franz.jpg', fb: yt('f78r0tpG5fg') },
   { t: 'Bratři', y: '2023', studio: 'FilmBrigade · Česká televize', dir: 'Tomáš Mašín', yt: '_ycEQ65wAbY', img: A+'bratri.jpg', fb: yt('_ycEQ65wAbY') },
