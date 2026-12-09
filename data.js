@@ -14,8 +14,8 @@ const yt = id => still(id) || `https://img.youtube.com/vi/${id}/maxresdefault.jp
    Roles exactly as credited on IMDb. One row per title,
    series shown with year range. Sorted by most recent year. */
 const credits = [
-  // — 2027 / 2026 · added 9 Dec 2026; titles on IMDb, Pavel's credit not filed yet. Kennedy: typographic placeholder until key art is out.
-  { t: 'Kennedy', y: 2027, studio: 'Netflix', role: 'supervising location manager', type: 'tv', img: A+'kennedy.jpg', tt: 'tt30292738', pending: true },
+  // — 2027 / 2026 · added 9 Dec 2026; titles on IMDb, Pavel's credit not filed yet. Kennedy: poster cropped from Netflix's first-look still.
+  { t: 'Kennedy', y: 2027, studio: 'Netflix', role: 'supervising location manager', type: 'tv', img: A+'kennedy.jpg', yt: 'c7ajLOTAgyc', tt: 'tt30292738', pending: true },
   { t: 'Lajna – konečně film!', o: 'in cinemas from 7 Jan 2027 (Bioscop)', y: 2027, studio: 'Logline Production · Bioscop', role: 'location manager', type: 'feature', img: A+'lajna-konecne-film.jpg', yt: 'xSlefMRlDPs', tt: 'tt45968458', pending: true },
   { t: 'Vyvolený', o: 'Gregorius, the Chosen One · in cinemas 3 Dec 2026', y: 2026, studio: 'Background Films · Artcam', role: 'supervising location manager', type: 'feature', img: A+'vyvoleny.jpg', yt: 'CaphDbpOJXs', tt: 'tt12389922', pending: true },
   { t: 'Rekordwoman', o: 'Record(wo)man · Oneplay original', y: 2026, studio: 'Oneplay · Bionaut', role: 'supervising location manager', type: 'tv', img: A+'rekordwoman.jpg', tt: 'tt38876129', pending: true },
@@ -117,6 +117,7 @@ const featured = [
   { t: 'Drive – The Pretenders', y: '2026', studio: 'Prime Video · Bavaria Fiction', dir: 'Sergej Moya', yt: '-sV69CJwUwU', img: A+'drive-the-pretenders.jpg', fb: yt('-sV69CJwUwU'), isNew: true },
   { t: 'Lajna – konečně film!', y: '2027', studio: 'Logline Production · Bioscop', dir: 'Vladimír Skórka', yt: 'xSlefMRlDPs', img: A+'lajna-konecne-film.jpg', fb: yt('xSlefMRlDPs'), isNew: true },
   { t: 'Vyvolený', y: '2026', studio: 'Background Films · Artcam', dir: 'Tomasz Mielnik', yt: 'CaphDbpOJXs', img: A+'vyvoleny.jpg', fb: yt('CaphDbpOJXs'), isNew: true },
+  { t: 'Kennedy', y: '2027', studio: 'Netflix', dir: 'series', yt: 'c7ajLOTAgyc', img: A+'kennedy.jpg', fb: yt('c7ajLOTAgyc'), isNew: true },
   { t: 'Rekordwoman', y: '2026', studio: 'Oneplay · Bionaut', dir: 'Dan Wlodarczyk', img: A+'rekordwoman.jpg', isNew: true },
   { t: 'Live a Little', y: '2025', studio: 'Film i Väst · Amarcord', dir: 'Fanny Ovesen', yt: '8y1DHBLoMQw', img: A+'live-a-little.jpg', fb: yt('8y1DHBLoMQw'), isNew: true },
   { t: 'Franz', y: '2025', studio: 'X-Filme · Bioscop', dir: 'Agnieszka Holland', yt: 'f78r0tpG5fg', img: A+'franz.jpg', fb: yt('f78r0tpG5fg') },
