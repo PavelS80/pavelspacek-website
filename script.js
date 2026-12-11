@@ -562,7 +562,7 @@
     const name = f.elements.name.value.trim();
     const email = f.elements.email.value.trim();
     const msg = f.elements.message.value.trim();
-    const subject = encodeURIComponent(`Project inquiry — ${name}`);
+    const subject = encodeURIComponent(`${(window.tr || String)('Project inquiry')} — ${name}`);
     const body = encodeURIComponent(`${msg}\n\n—\n${name}\n${email}`);
     window.location.href = `mailto:${profile.email}?subject=${subject}&body=${body}`;
   });

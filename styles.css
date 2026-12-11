@@ -958,3 +958,10 @@ body::after {
 .polaroid img { border: 1px solid var(--line); }
 .polaroid figcaption { color: var(--dim); padding-top: 12px; }
 .polaroid__tape { display: none; }
+
+/* ---------- 11 Dec, language switch EN / CZ (i18n.js) ---------- */
+.lang { display: inline-flex; align-items: center; gap: 6px; font-size: 11px; letter-spacing: .14em; color: var(--dim); }
+.lang button { background: none; border: 0; padding: 6px 2px; font: inherit; letter-spacing: inherit; color: var(--dim); cursor: pointer; transition: color .3s; }
+.lang button:hover { color: var(--gold); }
+.lang button.is-on { color: var(--bone); border-bottom: 1px solid var(--stamp); }
+.mobile-menu__foot .lang { font-size: inherit; letter-spacing: inherit; }
