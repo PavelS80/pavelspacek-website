@@ -21,7 +21,7 @@
   const pad = (n, l = 2) => String(n).padStart(l, '0');
   const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const byTT = Object.fromEntries(credits.map(c => [c.tt, c]));
-  const metaLine = c => `${c.studio} · ${c.role}${c.pending ? ' · IMDb credit pending' : ''}`;
+  const metaLine = c => `${c.studio} · ${c.role}`;
 
   /* Image with fallback chain */
   function imgTag(src, fallbacks, alt, eager, cls) {
@@ -335,7 +335,7 @@
 
   function pcard({ c, poster, isNew }, i, tag) {
     const stampEl = isNew ? '<span class="stamp stamp--red pcard__stamp pcard__stamp--new">NEW</span>'
-      : c.pending ? '<span class="stamp stamp--red pcard__stamp">CREDIT PENDING</span>' : '';
+      : '';
     const cue = c.yt ? '<span class="pcard__cue">▶ PLAY TRAILER</span>' : onImdb(c) ? '<span class="pcard__cue pcard__cue--imdb">IMDb ↗</span>' : '<span class="pcard__cue pcard__cue--imdb">IN POST</span>';
     const inner = `
       <span class="pcard__poster">
@@ -345,13 +345,12 @@
         <span class="pcard__over">
           <span class="pcard__studio mono">${esc(c.studio)}</span>
           <span class="pcard__role mono">${esc(c.role)}</span>
-          ${c.pending ? '<span class="pcard__note mono">IMDb credit pending</span>' : ''}
           ${cue}
         </span>
       </span>
       <span class="pcard__title">${esc(c.t)}</span>
       <span class="pcard__sub mono">${esc(c.role)}</span>`;
-    const label = `${c.t} — ${c.role}, ${c.studio}${c.pending ? ', IMDb credit pending' : ''}. ${c.yt ? 'Play trailer' : onImdb(c) ? 'Open on IMDb' : 'In post-production'}`;
+    const label = `${c.t} — ${c.role}, ${c.studio}. ${c.yt ? 'Play trailer' : onImdb(c) ? 'Open on IMDb' : 'In post-production'}`;
     return c.yt
       ? `<li><button class="pcard${isNew ? ' pcard--new' : ''}" type="button" data-tt="${esc(c.tt)}" aria-label="${esc(label)}">${inner}</button></li>`
       : onImdb(c) ? `<li><a class="pcard" href="${imdbTitle(c.tt)}" target="_blank" rel="noopener" aria-label="${esc(label)}">${inner}</a></li>`
@@ -404,7 +403,7 @@
         <div class="ifile__body">
           <div class="ifile__head mono">
             <span>FILE ${fileNo(c)} · ${typeLabel(c)}</span>
-            ${c.pending ? '<span class="stamp stamp--red ifile__stamp">IMDb CREDIT PENDING</span>' : '<span class="stamp stamp--gold ifile__stamp">ON RECORD</span>'}
+            ${c.pending ? '' : '<span class="stamp stamp--gold ifile__stamp">ON RECORD</span>'}
           </div>
           <h3 class="ifile__title">${esc(c.t)}</h3>
           ${c.o ? `<p class="ifile__orig">${esc(c.o)}</p>` : ''}
@@ -412,7 +411,6 @@
             <div><dt>STUDIO</dt><dd>${esc(c.studio)}</dd></div>
             <div><dt>ROLE</dt><dd class="ifile__role">${esc(c.role)}</dd></div>
             <div><dt>FORMAT</dt><dd>${typeLong(c)}</dd></div>
-            ${c.pending ? `<div><dt>NOTE</dt><dd>${onImdb(c) ? 'Title is on IMDb; the credit under this name is not filed yet.' : 'Wrapped in 2026, not on IMDb yet; the credit follows the title.'}</dd></div>` : ''}
           </dl>
           <div class="ifile__actions mono">
             ${c.yt ? '<button class="ibtn ibtn--solid" type="button" data-play>▶ PLAY TRAILER</button>' : '<span class="ibtn ibtn--off">NO TRAILER ON FILE</span>'}
@@ -454,7 +452,7 @@
       const open = state.open === c;
       const cardId = `ifile-${c.tt}`;
       const row = document.createElement('div');
-      row.className = 'irow' + (open ? ' is-open' : '') + (c.pending ? ' irow--pending' : '');
+      row.className = 'irow' + (open ? ' is-open' : '');
       row.tabIndex = 0;
       row.setAttribute('role', 'button');
       row.setAttribute('aria-expanded', String(open));
@@ -462,7 +460,7 @@
       row.innerHTML = `
         <span class="irow__no">FILE ${fileNo(c)}</span>
         <span class="irow__thumb">${c.img ? `<img src="${esc(c.img)}" alt="" loading="lazy" decoding="async" onerror="this.style.display='none'" />` : ''}</span>
-        <span class="irow__title">${esc(c.t)}${c.o ? `<em>${esc(c.o)}</em>` : ''}${c.pending ? '<span class="irow__flag mono">IMDb CREDIT PENDING</span>' : ''}</span>
+        <span class="irow__title">${esc(c.t)}${c.o ? `<em>${esc(c.o)}</em>` : ''}</span>
         <span class="irow__studio">${esc(c.studio)}</span>
         <span class="irow__role">${esc(c.role)}</span>
         <span class="irow__type">${typeLabel(c)}</span>
