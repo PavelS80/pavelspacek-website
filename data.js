@@ -3,11 +3,11 @@
    pending: true = Pavel's IMDb credit not filed yet).
    featured: the 20 hand-picked titles + Kluci (isNew). Fields: t title, o alt title, y/ey years,
    studio, role (exact IMDb credit), type feature|tv|short, img poster, yt YouTube trailer id, tt IMDb id. */
-const A = 'assets/';
+const A = '/assets/';
 /* Clean 1280x720 frames grabbed from the trailers (no burned-in "OFFICIAL TRAILER" text or channel logos).
    Any trailer without a local still falls back to the YouTube thumbnail. */
 const STILLS = new Set(['-sV69CJwUwU', 'nulvWqYUM8k', 'HPB7fV7f_f8', 'Uia6y9SRsj4', '1KsyZF590NM', '6FlNemUn78U', 'AQEN9V8r6TM', 'Ss717FniM9I']);
-const still = id => STILLS.has(id) ? `assets/stills/${id}.jpg` : null;
+const still = id => STILLS.has(id) ? `/assets/stills/${id}.jpg` : null;
 const yt = id => still(id) || `https://img.youtube.com/vi/${id}/maxresdefault.jpg`;
 
 /* ---- Complete IMDb record — 52 credits (nm1623179) ----

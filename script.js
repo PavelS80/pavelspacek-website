@@ -574,7 +574,7 @@
      ============================================================ */
   (function reveal() {
     if (!('IntersectionObserver' in window) || reduced) return;
-    const targets = document.querySelectorAll('.sec-head, .sec-lede, .about__grid, .stat, .drawer, .op, .contact__grid');
+    const targets = document.querySelectorAll('.sec-head, .sec-lede, .about__grid, .stat, .drawer, .loc, .op, .contact__grid');
     const vh = window.innerHeight;
     const pending = [];
     targets.forEach(el => {
