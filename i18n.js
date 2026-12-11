@@ -56,13 +56,13 @@
       tagline: 'Hledám místa, kde se odehrávají filmy.',
       about: [
         'Location manager v Praze od roku 2001: celovečerní filmy, seriály, reklamy a videoklipy, od hollywoodských studiových filmů po české, německé, turecké, japonské a bollywoodské produkce.',
-        'Produkce si mě najímají přímo na lokační oddělení a rád vezmu projekt jakékoli velikosti, od jedné lokace pro jednodenní reklamu po celý seriál. Pošlete scénář nebo moodboard a termíny a během několika dní dostanete první výběr z mého archivu 100 000+ lokací, zdarma a nezávazně. Na větší natáčení přivedu svůj tým Film Hunters.',
+        'Produkce si mě najímají přímo na lokační oddělení a rád vezmu projekt jakékoli velikosti, od jedné lokace pro jednodenní reklamu po celý seriál. Pošlete scénář nebo moodboard a termíny a během několika dní dostanete první výběr z mého archivu 35 000+ lokací a 870 000+ fotek, zdarma a nezávazně. Na větší natáčení přivedu svůj tým Film Hunters.',
       ],
       services: [
         ['Hledání lokací', 'Rozbor scénáře, kreativní konzultace, výběr lokací. Jedna lokace i celý projekt.'],
         ['Povolení a jednání s úřady', 'Povolení, smlouvy, městské části, policie, památková péče.'],
         ['Location management na place', 'Base camp, ochrana lokace, logistika, uvedení do původního stavu.'],
-        ['Archiv — ČR a SR', '100 000+ lokací z 25 let obhlídek. První výběr dostanete zdarma, během několika dní.'],
+        ['Archiv — ČR a SR', '35 000+ lokací a 870 000+ fotek z 25 let obhlídek. První výběr dostanete zdarma, během několika dní.'],
       ],
     });
   }
@@ -122,8 +122,8 @@
     // index
     'Index of productions': 'Rejstřík produkcí',
     'FILES ON RECORD': 'SPISŮ V EVIDENCI',
-    'The complete record, every role exactly as credited on IMDb. Open any file for the poster, studio, role and trailer.':
-      'Kompletní přehled, každá role přesně tak, jak je uvedena na IMDb. Po rozkliknutí řádku uvidíte plakát, studio, roli a trailer.',
+    'The complete record, roles as credited; the newest titles are still being added to IMDb. Open any file for the poster, studio, role and trailer.':
+      'Kompletní přehled, role podle titulků; nejnovější tituly se na IMDb teprve doplňují. Po rozkliknutí řádku uvidíte plakát, studio, roli a trailer.',
     'SEARCH': 'HLEDAT',
     'Title, studio or role': 'Název, studio nebo role',
     'ALL FILES': 'VŠE',
@@ -141,8 +141,8 @@
     'For producers:': 'Pro producenty (anglicky):',
     // contact
     'NEW PROJECT — INTAKE FORM': 'NOVÝ PROJEKT — POPTÁVKA',
-    'Looking for locations in the Czech Republic? Send the script or a moodboard, shoot dates and the places you need. The first selection from my archive of 100,000+ locations is free, with no obligation. Any size, from one location to a full series.':
-      'Hledáte lokace v České republice? Pošlete scénář nebo moodboard, termíny natáčení a místa, která potřebujete. První výběr z mého archivu 100 000+ lokací je zdarma a nezávazně. Jakákoli velikost, od jedné lokace po celý seriál.',
+    'Looking for locations in the Czech Republic? Send the script or a moodboard, shoot dates and the places you need. The first selection from my archive of 35,000+ locations is free, with no obligation. Any size, from one location to a full series.':
+      'Hledáte lokace v České republice? Pošlete scénář nebo moodboard, termíny natáčení a místa, která potřebujete. První výběr z mého archivu 35 000+ lokací je zdarma a nezávazně. Jakákoli velikost, od jedné lokace po celý seriál.',
     'NAME / PRODUCTION': 'JMÉNO / PRODUKCE',
     'PROJECT / BRIEF': 'PROJEKT / ZADÁNÍ',
     'FILE THE REQUEST →': 'ODESLAT POPTÁVKU →',
